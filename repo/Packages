@@ -1,0 +1,17 @@
+Package: ca.phoenixhq.tweaksettings
+Version: 1.0.0
+Architecture: iphoneos-arm64e
+Maintainer: Nebbs
+Installed-Size: 288
+Depends: preferenceloader
+Replaces: com.creaturecoding.tweaksettings
+Filename: ./debs/ca.phoenixhq.tweaksettings_1.0.0_iphoneos-arm64e.deb
+Size: 60660
+MD5sum: 8c786ebc96117e2a9e7909b949a2215a
+SHA1: 75769afa2689f930a98727527c364c7bcfb51763
+SHA256: 779a05f4aa0178bcdc035b7d30b10c797886a8ee4ac05ca255f40e70a30643e1
+Section: Applications
+Description: Dedicated app for tweak settings
+Author: Nebbs
+Name: TweakSettings
+
